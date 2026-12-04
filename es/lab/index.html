@@ -34,9 +34,26 @@
 .facts dt{font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:#64748b;font-weight:700}
 .facts dd{margin:.3rem 0 0;color:#e2e8f0;font-size:.95rem;line-height:1.55}
 .facts .wide{grid-column:1/-1}
+/* AleuyLabs services */
+.services a{color:#7dd3fc;text-underline-offset:.2em}
+.services a:focus-visible{outline:2px solid #7dd3fc;outline-offset:4px}
+.services{width:100%;max-width:980px;margin:0 0 2.5rem;padding:clamp(1.1rem,4vw,2rem);border:1px solid rgba(56,189,248,.26);border-radius:16px;background:rgba(15,23,42,.86);scroll-margin-top:9rem}
+.services h2{font-size:clamp(1.35rem,3vw,1.8rem);line-height:1.2}
+.services p{color:#cbd5e1;font-size:.94rem;line-height:1.6;margin-top:.55rem}
+.services-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.1rem 0}
+.services-grid>div{padding:1rem;border-radius:12px;border:1px solid #334155;background:#172338}
+.services h3{font-size:1rem;line-height:1.35}
+.services-proof{border-left:2px solid #38bdf8;padding-left:.85rem}
+.services .services-contact{display:inline-flex;align-items:center;min-height:44px;max-width:100%;margin-top:1.25rem;padding:.55rem .85rem;border-radius:8px;background:#7dd3fc;color:#0f172a;font-weight:700;text-decoration:none}
+.services .services-contact:hover{background:#bae6fd}
+@media(max-width:620px){.services-grid{grid-template-columns:1fr}}
+
+@media(min-width:721px){.services{scroll-margin-top:5.5rem}}
+.lab-case-heading{margin:0 0 .85rem;font-size:1.35rem}
+@media(max-width:720px){.lab-nav{flex-wrap:wrap;gap:.45rem .85rem!important;padding:.8rem .75rem!important}.services{scroll-margin-top:6rem}}
 </style>
 <html lang="es">
-<head><script>(function(){var s=localStorage.getItem('fa-lang');var n=((navigator.languages&&navigator.languages[0])||navigator.language||'en').slice(0,2).toLowerCase();var t=(s==='es'||s==='fr'||s==='en')?s:((n==='es'||n==='fr')?n:'en');var p=location.pathname;var cur='en';if(p==='/es'||p.indexOf('/es/')===0)cur='es';else if(p==='/fr'||p.indexOf('/fr/')===0)cur='fr';if(t===cur)return;var base=p;if(cur!=='en'){base=p.replace(/^\/(es|fr)/,'')||'/';}var dest=(t==='en')?base:('/'+t+base);location.replace(dest);})();</script>
+<head><script>(function(){var s=localStorage.getItem('fa-lang');var n=((navigator.languages&&navigator.languages[0])||navigator.language||'en').slice(0,2).toLowerCase();var t=(s==='es'||s==='fr'||s==='en')?s:((n==='es'||n==='fr')?n:'en');var p=location.pathname;var cur='en';if(p==='/es'||p.indexOf('/es/')===0)cur='es';else if(p==='/fr'||p.indexOf('/fr/')===0)cur='fr';if(t===cur)return;var base=p;if(cur!=='en'){base=p.replace(/^\/(es|fr)/,'')||'/';}var dest=(t==='en')?base:('/'+t+base);location.replace(dest+location.search+location.hash);})();</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Product Lab — Francisco Aleuy</title>
@@ -45,7 +62,7 @@
 </head>
 <body>
 
-<nav style="display: flex; justify-content: center; gap: 2rem; padding: 1.5rem; background: rgba(15, 23, 42, 0.95); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 100; border-bottom: 1px solid rgba(56, 189, 248, 0.1);">
+<nav class="lab-nav" style="display: flex; justify-content: center; gap: 2rem; padding: 1.5rem; background: rgba(15, 23, 42, 0.95); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 100; border-bottom: 1px solid rgba(56, 189, 248, 0.1);">
   <a href="/es/#about" class="nav-link">Sobre mí</a>
   <a href="/es/#experience" class="nav-link">Experiencia</a>
   <a href="/es/it/#projects" class="nav-link">Proyectos</a>
@@ -57,7 +74,23 @@
 <main style="max-width: 800px; margin: 0 auto; padding: 0 1.5rem;">
 <div style="max-width:800px;margin:0 auto;padding:4rem 1rem">
 
-  <header style="margin-bottom:3rem"><span class="eyebrow">Francisco Aleuy &middot; Product Lab</span><h1 style="font-size:2.5rem;line-height:1.2;color:#f8fafc;margin-bottom:1rem">Product Lab</h1><p class="case-tldr">Productos que construyo por mi cuenta: descubrimiento, decisiones, construcción y pruebas. Cada caso sigue el mismo orden: el problema, descubrimiento, decisiones clave, qué construí, estado y resultados, qué sigue.</p></header>
+  <header style="margin-bottom:3rem"><span class="eyebrow">Francisco Aleuy &middot; Product Lab</span><h1 style="font-size:2.5rem;line-height:1.2;color:#f8fafc;margin-bottom:1rem">Product Lab</h1><p class="case-tldr">Productos que he construido, las decisiones detrás de ellos y lo que aprendí al probarlos.</p></header>
+
+<section class="services" id="aleuylabs" aria-labelledby="aleuylabs-title">
+  <h2 id="aleuylabs-title">Trabaja con AleuyLabs</h2>
+  <p>Creo sitios web para pequeños negocios y ayudo a equipos a decidir qué construir primero.</p>
+  <div class="services-grid">
+    <div><h3>Sitios web y herramientas para tu negocio</h3><p>Lanza o mejora tu sitio. Incorpora reservas, formularios de contacto o automatizaciones simples para dedicar menos tiempo a responder mensajes y hacer tareas a mano.</p></div>
+    <div><h3>Product Owner por proyecto</h3><p>Convierte un problema de negocio en un plan: aclaremos qué necesitan tus clientes, prioricemos qué construir y probemos una primera versión antes de invertir en más desarrollo.</p></div>
+  </div>
+  <div class="services-proof">
+    <h3>SoyManada</h3>
+    <p>Construí un directorio en tres idiomas y decidí verificar a cada proveedor antes de publicarlo, para que las personas pudieran encontrar servicios confiables. <a href="/es/lab/soymanada/">Ver el caso SoyManada</a></p>
+  </div>
+  <a class="services-contact" href="mailto:faleuy@gmail.com?subject=Consulta%20de%20proyecto%20para%20AleuyLabs">Cuéntame sobre tu proyecto</a>
+</section>
+
+  <h2 class="lab-case-heading">Casos de estudio</h2>
   <a class="lab-card" href="/es/lab/content-loop/"><div class="lc-top"><h2>Content Loop, Osoyoos &amp; District Arts Council</h2><span class="status-badge st-live">En vivo</span></div><p>Un portal de contenidos para un consejo de artes con 18 grupos miembros, diseñado para seguir funcionando después de mi traspaso.</p><div class="stack-chips" style="margin:0 0 1rem"><span class="chip">Descubrimiento de producto</span><span class="chip">Organización sin fines de lucro</span><span class="chip">Supabase</span><span class="chip">Diseño del traspaso</span></div><span class="lc-go">Leer el caso &rarr;</span></a>
   <a class="lab-card" href="/es/lab/soymanada/"><div class="lc-top"><h2>SoyManada</h2><span class="status-badge st-live">En vivo</span></div><p>Un directorio trilingüe y verificado manualmente de servicios para hispanohablantes recién llegados a Canadá.</p><div class="stack-chips" style="margin:0 0 1rem"><span class="chip">React + Vite</span><span class="chip">Supabase</span><span class="chip">i18next</span><span class="chip">GitHub Actions</span></div><span class="lc-go">Leer el caso &rarr;</span></a>
   <a class="lab-card" href="/es/lab/resumonkey/"><div class="lc-top"><h2>Resumonkey</h2><span class="status-badge st-pilot">Piloto</span></div><p>Un digest diario de empleos que busca en tres mercados, puntúa cada oferta de 0 a 10 y explica el puntaje.</p><div class="stack-chips" style="margin:0 0 1rem"><span class="chip">Python/FastAPI</span><span class="chip">Next.js</span><span class="chip">Supabase</span><span class="chip">Render (cron)</span><span class="chip">Resend</span><span class="chip">GitHub</span></div><span class="lc-go">Leer el caso &rarr;</span></a>
