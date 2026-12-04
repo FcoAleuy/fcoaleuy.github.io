@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<style>:root{--background: #0f172a;--text-main: #f8fafc;--text-muted: #94a3b8;--accent: #38bdf8}body{background-color:var(--background);color:var(--text-main);font-family:Inter,sans-serif;margin:0}img{max-width:100%;height:auto}.contact-btn{display:flex;align-items:center;gap:.75rem;padding:.8rem 1.5rem;background:#1e293b99;border:1px solid rgba(148,163,184,.2);border-radius:12px;color:#e2e8f0;text-decoration:none;font-weight:500;transition:all .2s ease}.contact-btn:hover{background:#38bdf81a;border-color:#38bdf8;color:#38bdf8;transform:translateY(-2px)}.contact-btn.primary{background:#38bdf81a;border-color:#38bdf866;color:#38bdf8}.contact-btn.primary:hover{background:#38bdf833;box-shadow:0 0 15px #38bdf84d}.contact-grid{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-top:2rem}html{background-color:#0f172a!important;scroll-behavior:smooth}body{background-color:#0f172a!important;color:#f8fafc!important;margin:0;padding:0;font-family:Inter,sans-serif;line-height:1.6;overflow-x:hidden}h1,h2,h3,h4,h5,h6{color:#f8fafc!important}p,li{color:#cbd5e1}a{color:#38bdf8;text-decoration:none}.nav-link{color:#94a3b8!important;text-decoration:none;font-size:.9rem;font-weight:500;transition:color .2s}.nav-link:hover{color:#f8fafc!important}.nav-link.highlight{color:#38bdf8!important;font-weight:600}
+<style>:root{--background: #0f172a;--text-main: #f8fafc;--text-muted: #94a3b8;--accent: #38bdf8}body{background-color:var(--background);color:var(--text-main);font-family:Inter,sans-serif;margin:0}img{max-width:100%;height:auto}.contact-btn{display:flex;align-items:center;gap:.75rem;padding:.8rem 1.5rem;background:#1e293b99;border:1px solid rgba(148,163,184,.2);border-radius:12px;color:#e2e8f0;text-decoration:none;font-weight:500;transition:all .2s ease}.contact-btn:hover{background:#38bdf81a;border-color:#38bdf8;color:#38bdf8;transform:translateY(-2px)}.contact-btn.primary{background:#38bdf81a;border-color:#38bdf866;color:#38bdf8}.contact-btn.primary:hover{background:#38bdf833;box-shadow:0 0 15px #38bdf84d}.contact-grid{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-top:2rem}html{background-color:#0f172a!important;scroll-behavior:smooth}body{background-color:#0f172a!important;color:#f8fafc!important;margin:0;padding:0;font-family:Inter,sans-serif;line-height:1.6;overflow-x:clip}h1,h2,h3,h4,h5,h6{color:#f8fafc!important}p,li{color:#cbd5e1}a{color:#38bdf8;text-decoration:none}.nav-link{color:#94a3b8!important;text-decoration:none;font-size:.9rem;font-weight:500;transition:color .2s}.nav-link:hover{color:#f8fafc!important}.nav-link.highlight{color:#38bdf8!important;font-weight:600}
 .scroll-bar{position:fixed;top:0;left:0;height:2px;width:100%;background:linear-gradient(90deg,#38bdf8,#7dd3fc);transform-origin:left;transform:scaleX(0);z-index:200;pointer-events:none;animation:scrollProg linear;animation-timeline:scroll()}
 @keyframes scrollProg{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 .bg-glow{position:fixed;inset:0;z-index:-2;pointer-events:none;overflow:hidden}
@@ -48,7 +48,7 @@
 .case-nav a.next{text-align:right;margin-left:auto}
 .lab-card{display:block;background:rgba(56,189,248,.04);border:1px solid rgba(56,189,248,.16);border-radius:14px;padding:1.5rem 1.6rem;margin-bottom:1.1rem;transition:border-color .25s,transform .25s,box-shadow .25s}
 .lab-card:hover{border-color:rgba(56,189,248,.45);transform:translateY(-3px);box-shadow:0 10px 36px rgba(56,189,248,.1)}
-.lab-card h2{font-size:1.3rem;margin:0 0 .35rem;color:#f8fafc;line-height:1.3}
+.lab-card h3{font-size:1.3rem;margin:0 0 .35rem;color:#f8fafc;line-height:1.3}
 .lab-card p{margin:.2rem 0 .9rem;color:#cbd5e1;line-height:1.6}
 .lab-card .lc-top{display:flex;align-items:flex-start;gap:.7rem;justify-content:space-between;flex-wrap:wrap}
 .lab-card .lc-go{font-size:.85rem;color:#38bdf8;font-weight:600}
@@ -76,7 +76,9 @@
 .services-proof{border-left:2px solid #38bdf8;padding-left:.85rem}
 .services .services-contact{display:inline-flex;align-items:center;min-height:44px;max-width:100%;margin-top:1.25rem;padding:.55rem .85rem;border-radius:8px;background:#7dd3fc;color:#0f172a;font-weight:700;text-decoration:none}
 .services .services-contact:hover{background:#bae6fd}
-@media(max-width:620px){.services-grid{grid-template-columns:1fr}}
+html{overflow-x:clip}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.lab-card,.services .services-contact{transition:none}.lab-card:hover{transform:none}.scroll-bar{animation:none!important}}
+@media(max-width:620px){.lab-content{padding-inline:0!important}.services-grid{grid-template-columns:1fr}}
 
 @media(min-width:721px){.services{scroll-margin-top:5.5rem}}
 .lab-case-heading{margin:0 0 .85rem;font-size:1.35rem}
@@ -106,7 +108,7 @@
 <div class="bg-glow" aria-hidden="true"></div>
 
 <nav class="lab-nav" style="display: flex; justify-content: center; flex-wrap: wrap; gap: 1.5rem; padding: 1.5rem; background: rgba(15, 23, 42, 0.95); backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 100; border-bottom: 1px solid rgba(56, 189, 248, 0.1);">
-  <a href="/" class="nav-link" style="color:#64748b!important;font-size:.8rem">← franciscoaleuy.ca</a>
+  <a href="/" class="nav-link" style="color:#94a3b8!important;font-size:.8rem">← franciscoaleuy.ca</a>
   <a href="/it/#about" class="nav-link">About</a>
   <a href="/it/#method" class="nav-link">Method</a>
   <a href="/it/#work" class="nav-link">Work</a>
@@ -116,13 +118,14 @@
 </nav>
 
 <main style="max-width: 800px; margin: 0 auto; padding: 0 1.5rem;">
-<div style="max-width:800px;margin:0 auto;padding:4rem 1rem">
+<div class="lab-content" style="max-width:800px;margin:0 auto;padding:4rem 1rem">
 
   <header style="margin-bottom:3rem"><span class="eyebrow">Francisco Aleuy &middot; Product Lab</span><h1 style="font-size:2.5rem;line-height:1.2;color:#f8fafc;margin-bottom:1rem">Product Lab</h1><p class="case-tldr">Products I’ve built, the decisions behind them, and what I learned from testing.</p></header>
 
 <section class="services" id="aleuylabs" aria-labelledby="aleuylabs-title">
   <h2 id="aleuylabs-title">Work with AleuyLabs</h2>
   <p>I build websites and software tools for businesses and help teams decide what to build first. Based in Canada, I work remotely with clients worldwide.</p>
+  <a class="services-contact" href="mailto:faleuy@gmail.com?subject=AleuyLabs%20project%20inquiry">Tell me about your project</a>
   <div class="services-grid">
     <div><h3>Websites &amp; workflow tools</h3><p>Launch or improve your website. Add bookings, inquiry forms or simple automations so you spend less time chasing messages and doing things by hand.</p></div>
     <div><h3>Product Owner by project</h3><p>Turn a business problem into a plan: clarify what customers need, decide what to build first and test a small first version before committing to more development.</p></div>
@@ -131,14 +134,13 @@
     <h3>SoyManada</h3>
     <p>I built the directory in three languages and chose to verify providers manually before listing them, so users could find services they could trust. <a href="/lab/soymanada/">See the SoyManada case study</a></p>
   </div>
-  <a class="services-contact" href="mailto:faleuy@gmail.com?subject=AleuyLabs%20project%20inquiry">Tell me about your project</a>
 </section>
 
   <h2 class="lab-case-heading">Case studies</h2>
-  <a class="lab-card" href="/lab/content-loop/"><div class="lc-top"><h2>Content Loop, Osoyoos &amp; District Arts Council</h2><span class="status-badge st-live">Live</span></div><p>A content portal for an arts council with 18 member groups, designed to keep running after I hand it off.</p><div class="stack-chips" style="margin:0 0 1rem"><span class="chip">Product discovery</span><span class="chip">Nonprofit</span><span class="chip">Supabase</span><span class="chip">Handoff design</span></div><span class="lc-go">Read the case &rarr;</span></a>
-  <a class="lab-card" href="/lab/soymanada/"><div class="lc-top"><h2>SoyManada</h2><span class="status-badge st-live">Live</span></div><p>A trilingual, manually verified directory of services for Spanish-speaking newcomers to Canada.</p><div class="stack-chips" style="margin:0 0 1rem"><span class="chip">React + Vite</span><span class="chip">Supabase</span><span class="chip">i18next</span><span class="chip">GitHub Actions</span></div><span class="lc-go">Read the case &rarr;</span></a>
-  <a class="lab-card" href="/lab/resumonkey/"><div class="lc-top"><h2>Resumonkey</h2><span class="status-badge st-pilot">Pilot</span></div><p>A daily job digest that searches three markets, scores each listing 0 to 10 and explains the score.</p><div class="stack-chips" style="margin:0 0 1rem"><span class="chip">Python/FastAPI</span><span class="chip">Next.js</span><span class="chip">Supabase</span><span class="chip">Render (cron)</span><span class="chip">Resend</span><span class="chip">GitHub</span></div><span class="lc-go">Read the case &rarr;</span></a>
-  <a class="lab-card" href="/lab/craft-beer-qa/"><div class="lc-top"><h2>OtraChela: Chilean craft beer discovery platform (product and quality)</h2><span class="status-badge st-prog">In progress</span></div><p>Co-founder covering product management and quality on a 3-person team, from risk-based test planning to a new end-to-end automation base.</p><div class="stack-chips" style="margin:0 0 1rem"><span class="chip">Risk-based testing</span><span class="chip">ISTQB</span><span class="chip">Playwright</span><span class="chip">AI-assisted QA</span><span class="chip">Product management</span></div><span class="lc-go">Read the case &rarr;</span></a>
+  <a class="lab-card" href="/lab/content-loop/"><div class="lc-top"><h3>Content Loop, Osoyoos &amp; District Arts Council</h3><span class="status-badge st-live">Live</span></div><p>A content portal for an arts council with 18 member groups, designed to keep running after I hand it off.</p><div class="stack-chips" style="margin:0 0 1rem"><span class="chip">Product discovery</span><span class="chip">Nonprofit</span><span class="chip">Supabase</span><span class="chip">Handoff design</span></div><span class="lc-go">Read the case &rarr;</span></a>
+  <a class="lab-card" href="/lab/soymanada/"><div class="lc-top"><h3>SoyManada</h3><span class="status-badge st-live">Live</span></div><p>A trilingual, manually verified directory of services for Spanish-speaking newcomers to Canada.</p><div class="stack-chips" style="margin:0 0 1rem"><span class="chip">React + Vite</span><span class="chip">Supabase</span><span class="chip">i18next</span><span class="chip">GitHub Actions</span></div><span class="lc-go">Read the case &rarr;</span></a>
+  <a class="lab-card" href="/lab/resumonkey/"><div class="lc-top"><h3>Resumonkey</h3><span class="status-badge st-pilot">Pilot</span></div><p>A daily job digest that searches three markets, scores each listing 0 to 10 and explains the score.</p><div class="stack-chips" style="margin:0 0 1rem"><span class="chip">Python/FastAPI</span><span class="chip">Next.js</span><span class="chip">Supabase</span><span class="chip">Render (cron)</span><span class="chip">Resend</span><span class="chip">GitHub</span></div><span class="lc-go">Read the case &rarr;</span></a>
+  <a class="lab-card" href="/lab/craft-beer-qa/"><div class="lc-top"><h3>OtraChela: Chilean craft beer discovery platform (product and quality)</h3><span class="status-badge st-prog">In progress</span></div><p>Co-founder covering product management and quality on a 3-person team, from risk-based test planning to a new end-to-end automation base.</p><div class="stack-chips" style="margin:0 0 1rem"><span class="chip">Risk-based testing</span><span class="chip">ISTQB</span><span class="chip">Playwright</span><span class="chip">AI-assisted QA</span><span class="chip">Product management</span></div><span class="lc-go">Read the case &rarr;</span></a>
   <p class="fig-note">Figures as of November 2026</p>
 
 </div>
