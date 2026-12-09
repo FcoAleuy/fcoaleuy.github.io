@@ -84,4 +84,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://franciscoaleuy.ca/fr/it/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://franciscoaleuy.ca/it/"/>
   </url>
+  <url>
+    <loc>https://franciscoaleuy.ca/es/clases-de-canto/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://franciscoaleuy.ca/es/clases-de-canto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://franciscoaleuy.ca/singing-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://franciscoaleuy.ca/singing-lessons/"/>
+  </url>
+  <url>
+    <loc>https://franciscoaleuy.ca/singing-lessons/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://franciscoaleuy.ca/es/clases-de-canto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://franciscoaleuy.ca/singing-lessons/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://franciscoaleuy.ca/singing-lessons/"/>
+  </url>
 </urlset>
