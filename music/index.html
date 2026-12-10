@@ -117,6 +117,9 @@ hr{border:none;height:1px;background:linear-gradient(90deg,transparent,rgba(167,
   .hero-frame::before,.hero-frame::after{animation:none!important}
   .hero-frame::before{background:linear-gradient(135deg,#a78bfa,#c084fc)}
 }
+.archive summary{cursor:pointer;color:var(--accent);font-weight:700;padding:.55rem 0}
+.archive section{margin-top:1.25rem}
+#credits,#contact,#story{scroll-margin-top:8rem}
 </style>
 
 </head><body>
@@ -128,9 +131,9 @@ hr{border:none;height:1px;background:linear-gradient(90deg,transparent,rgba(167,
   <a href="/" class="nav-link" style="display:flex;align-items:center;gap:.35rem"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>franciscoaleuy.ca</a>
   <span style="color:rgba(167,139,250,.25);user-select:none">|</span>
   <a href="/music/" class="nav-link active">Performer</a>
+  <a href="#acoustic-duo" class="nav-link">Live</a>
   <a href="#singing-lessons" class="nav-link">Singing Lessons</a>
   <a href="/music/#credits" class="nav-link">Credits</a>
-  <a href="/music/#hospitality" class="nav-link">Hospitality</a>
   <a href="/music/#contact" class="nav-link">Contact</a>
 </nav>
 
@@ -149,31 +152,8 @@ hr{border:none;height:1px;background:linear-gradient(90deg,transparent,rgba(167,
   <h1 class="hero-name" style="margin:.4rem 0 .25rem;font-size:2.1rem;letter-spacing:-.02em">Francisco Aleuy</h1>
   <p class="hero-role" style="font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.2em;margin:0 0 1.1rem;text-transform:uppercase">Singer · Live Performer · Musical Theatre</p>
   <p class="hero-bio" style="color:#94a3b8;max-width:520px;margin:0 auto;font-size:.93rem;line-height:1.75">I’m a Chilean singer and The Voice Chile semi-finalist based in Vancouver, Canada. I sing with The Heartbreak Society and work in musical theatre. I’m open to bookings and collaborations internationally, subject to availability.</p>
+  <div class="btn-row"><a class="btn primary" href="#contact">Book a show</a><a class="btn" href="#singing-lessons">Singing lessons</a></div>
 </div>
-
-<hr>
-
-<section id="singing-lessons" aria-labelledby="singing-lessons-title" style="scroll-margin-top:10rem">
-  <span class="label">Vancouver, BC</span>
-  <h2 id="singing-lessons-title" style="margin-top:.25rem;font-size:1.65rem">Singing lessons in Vancouver</h2>
-  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:1.35rem">
-    <div style="flex:1 1 19rem;min-width:0">
-      <p>I teach singing in Vancouver and have been performing in musical theatre since 2018. Bring a song you love and we’ll work on it phrase by phrase: how to breathe, how to use your voice and body, and how to bring out the emotion behind the words. We’ll explore what you want the listener to feel and how to make the song your own.</p>
-      <a class="btn primary" href="mailto:faleuy@gmail.com?subject=Singing%20lessons%20in%20Vancouver">Ask about singing lessons</a>
-    </div>
-    <div style="flex:1 1 20rem;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;align-items:start">
-      <figure style="min-width:0;margin:0">
-        <img src="/assets/andromeda/cuentanos.jpg" alt="Francisco Aleuy as Jesus, standing with one arm extended toward the ensemble under stage lights" width="1439" height="959" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:8/7;object-fit:cover;border-radius:10px;border:1px solid rgba(167,139,250,.28);box-sizing:border-box;object-position:48% 47%">
-        <figcaption style="margin-top:.5rem;color:#cbd5e1;font-size:.8rem;line-height:1.45">Francisco as Jesus in <em>Jesus Christ Superstar</em> · Agrupación Andrómeda, 2026</figcaption>
-      </figure>
-      <figure style="min-width:0;margin:0">
-        <img src="/assets/The%20Voice.jpeg" alt="Francisco Aleuy beside the The Voice Chile logo" width="960" height="741" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:8/7;object-fit:cover;border-radius:10px;border:1px solid rgba(167,139,250,.28);box-sizing:border-box;object-position:43% 45%">
-        <figcaption style="margin-top:.5rem;color:#cbd5e1;font-size:.8rem;line-height:1.45">The Voice Chile · 2023 semifinalist<br><a href="https://www.youtube.com/watch?v=lA3OizSsjFg" style="color:var(--accent);text-underline-offset:.18em">Watch “Getsemaní”</a></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
 
 <hr>
 
@@ -191,7 +171,6 @@ hr{border:none;height:1px;background:linear-gradient(90deg,transparent,rgba(167,
 
 <hr>
 
-<!-- THE HEARTBREAK SOCIETY · Vancouver · latest. After December 11, 2026 remove the "next show" tag and the last sentence of the paragraph. -->
 <section id="heartbreak">
   <span class="label">Latest &middot; Vancouver &middot; 2026</span>
   <h2 style="margin-top:.25rem;font-size:1.65rem">The Heartbreak Society</h2>
@@ -225,16 +204,48 @@ hr{border:none;height:1px;background:linear-gradient(90deg,transparent,rgba(167,
 
 <hr>
 
-<section id="despecho-van" style="scroll-margin-top:7rem">
-  <span class="label">Backstage &middot; Vancouver</span>
-  <h2 style="margin-top:.25rem;font-size:1.65rem">Despecho Van</h2>
-  <p>A backstage moment filmed by Cristian Fuentes.</p>
-  <a class="btn" href="https://drive.google.com/file/d/1Z5-tkIAAQJBLapdJMtTgECBCmVcNjRta/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Open the original video in Google Drive ↗</a>
+<section id="story" aria-labelledby="story-title">
+  <h2 id="story-title">From The Voice to the stage</h2>
+  <p>I sang Getsemaní for my blind audition on The Voice Chile in 2023. Three years later, I played Jesus in Jesucristo Superstar with Agrupación Andrómeda.</p>
 </section>
 
-<hr>
+<section id="voice">
+  <span class="label">National television · 2023</span>
+  <h2 style="margin-top:.25rem;font-size:1.65rem">The Voice Chile — Semi-Finalist</h2>
+  <div style="display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.1rem">
+    <span class="tag">Team Francisca Valenzuela</span>
+    <span class="tag gray">Chilevisión · prime-time</span>
+    <span class="tag gray">Top ~10 of ~120 contestants</span>
+  </div>
+  <p>Reached the semi-finals of <strong style="color:#f8fafc">The Voice Chile</strong>, captivating judges and audiences with a repertoire spanning rock, Latin balladry, and folk — from Aerosmith to Los Jaivas. Coached by singer-songwriter <strong style="color:#f8fafc">Francisca Valenzuela</strong>.</p>
+  <div class="video-2col">
+    <div>
+      <p style="font-size:.78rem;color:#64748b;margin:0 0 .5rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase">Blind audition — Getsemaní</p>
+      <div class="video-wrap">
+        <iframe loading="lazy" src="https://www.youtube.com/embed/lA3OizSsjFg" title="Francisco Aleuy — Getsemaní — Blind Audition" allowfullscreen allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture"></iframe>
+      </div>
+    </div>
+    <div>
+      <p style="font-size:.78rem;color:#64748b;margin:0 0 .5rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase">Round of 16 — Dream On</p>
+      <div class="video-wrap">
+        <iframe loading="lazy" src="https://www.youtube.com/embed/Lds8A4lGtVQ" title="Francisco Aleuy — Dream On — Octavos de Final" allowfullscreen allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture"></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:.5rem">
+    <p style="font-size:.76rem;font-weight:700;color:#64748b;letter-spacing:.12em;text-transform:uppercase;margin:0 0 .75rem">Repertoire · The Voice Chile 2023</p>
+    <div>
+      <span class="tag">Getsemaní — Jesus Christ Superstar</span>
+      <span class="tag">Como Quisiera Decirte — Los Ángeles Negros</span>
+      <span class="tag">Y Si Fuera Ella — Alejandro Sanz</span>
+      <span class="tag">Ahora Quién — Marc Anthony</span>
+      <span class="tag">Dream On — Aerosmith</span>
+      <span class="tag">Sube a Nacer Conmigo Hermano — Los Jaivas</span>
+      <span class="tag">La Nave del Olvido — José José</span>
+    </div>
+  </div>
+</section>
 
-<!-- ANDRÓMEDA 2026 -->
 <section id="andromeda">
   <span class="label">2026</span>
   <h2 style="margin-top:.25rem;font-size:1.65rem">Jesucristo Superstar</h2>
@@ -287,128 +298,62 @@ hr{border:none;height:1px;background:linear-gradient(90deg,transparent,rgba(167,
     </a>
   </div>
 
-  <div style="background:rgba(245,158,11,.06);border:1px solid rgba(245,158,11,.2);border-radius:10px;padding:1rem 1.2rem;margin-top:1.25rem;display:flex;gap:.75rem;align-items:flex-start">
-    <span style="flex-shrink:0;display:flex;align-items:center;margin-top:.1rem"><svg width="17" height="17" viewBox="0 0 24 24" fill="#f59e0b" aria-hidden="true"><path d="M12 2c0 0 1.1 7.4 3 9.5C17.1 13.7 24 12 24 12s-7.1 1-9 3.5C13.1 17.7 12 24 12 24s-1.1-7.4-3-9.5C7.1 12.2 0 12 0 12s7.1-1 9-3.5C10.9 7 12 2 12 2z"/></svg></span>
-    <p style="margin:0;font-size:.88rem;color:#94a3b8;line-height:1.65"><strong style="color:#f59e0b">Full circle:</strong> His blind audition on The Voice Chile (2023) was "Getsemaní" — the song Jesus Christ sings the night before his crucifixion. Three years later, he <em>was</em> Jesus Christ on stage with one of Chile's most storied companies.</p>
-  </div>
+
 </section>
 
 <hr>
 
-<!-- ARTISTIC JOURNEY GALLERY -->
-<section id="journey-gallery">
-  <span class="label">The story in images</span>
-  <h2 style="margin-top:.25rem;font-size:1.65rem">A Life on Stage</h2>
-  <p style="color:#94a3b8;font-size:.9rem;margin:.35rem 0 1rem;line-height:1.7">From a first piano lesson in Patagonia to the national stage — a visual journey through more than two decades of music, theatre, and performance.</p>
-
-  <div class="journey-gallery">
-    <div class="journey-track" id="jt">
-      <div class="journey-slide">
-        <img src="/assets/theatre-lesmis.png" alt="Les Misérables 2018 — Marius Pontmercy" loading="lazy">
-        <div class="journey-caption">
-          <div class="jc-era">2018 · Musical Theatre Debut</div>
-          <div class="jc-title">Les Misérables</div>
-          <div class="jc-role">Marius Pontmercy · Teatro Municipal de Cerro Navia, Santiago</div>
-        </div>
-      </div>
-      <div class="journey-slide">
-        <img src="/assets/theatre-wss.png" alt="Éxitos de Broadway 2019 — Riff" loading="lazy">
-        <div class="journey-caption">
-          <div class="jc-era">2019 · Teatro Municipal de Las Condes</div>
-          <div class="jc-title">Éxitos de Broadway</div>
-          <div class="jc-role">Riff (West Side Story) · Ensemble: Mamma Mia!, Wicked, The Greatest Showman</div>
-        </div>
-      </div>
-      <div class="journey-slide">
-        <img src="/assets/theatre-habito.png" alt="Cambio de Hábito 2019 — Happy Day" loading="lazy">
-        <div class="journey-caption">
-          <div class="jc-era">2019 · Musical Vecinal de Las Condes</div>
-          <div class="jc-title">Cambio de Hábito</div>
-          <div class="jc-role">Happy Day · Teatro Municipal de Las Condes, Santiago</div>
-        </div>
-      </div>
-      <div class="journey-slide">
-        <img src="/assets/theatre-hair.png" alt="Hair 2021 — Claude" loading="lazy">
-        <div class="journey-caption">
-          <div class="jc-era">2021 · Las Condes</div>
-          <div class="jc-title">Hair</div>
-          <div class="jc-role">Claude · Teatro Municipal de Las Condes, Santiago</div>
-        </div>
-      </div>
+<section id="singing-lessons" aria-labelledby="singing-lessons-title" style="scroll-margin-top:10rem">
+  <span class="label">Vancouver, BC</span>
+  <h2 id="singing-lessons-title" style="margin-top:.25rem;font-size:1.65rem">Singing lessons in Vancouver</h2>
+  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:1.35rem">
+    <div style="flex:1 1 19rem;min-width:0">
+      <p>I teach singing in Vancouver and have been performing in musical theatre since 2018. Bring a song you love and we’ll work on it phrase by phrase: how to breathe, how to use your voice and body, and how to bring out the emotion behind the words. We’ll explore what you want the listener to feel and how to make the song your own.</p>
+      <a class="btn primary" href="mailto:faleuy@gmail.com?subject=Singing%20lessons%20in%20Vancouver">Ask about singing lessons</a>
     </div>
-    <button class="journey-btn prev" onclick="journeyNav(-1)" aria-label="Previous">&lsaquo;</button>
-    <button class="journey-btn next" onclick="journeyNav(1)" aria-label="Next">&rsaquo;</button>
-  </div>
-  <div class="journey-dots" id="jdots"></div>
-</section>
-
-<script>(function(){
-  var total=4,idx=0;
-  var track=document.getElementById('jt');
-  var dotsEl=document.getElementById('jdots');
-  for(var i=0;i<total;i++){
-    var d=document.createElement('button');
-    d.className='journey-dot'+(i===0?' active':'');
-    d.setAttribute('aria-label','Slide '+(i+1));
-    d.setAttribute('data-i',i);
-    d.addEventListener('click',function(){journeyGoTo(parseInt(this.getAttribute('data-i')));});
-    dotsEl.appendChild(d);
-  }
-  function journeyGoTo(n){
-    idx=(n+total)%total;
-    track.style.transform='translateX(-'+(idx*100)+'%)';
-    var dots=dotsEl.querySelectorAll('.journey-dot');
-    dots.forEach(function(d,i){d.className='journey-dot'+(i===idx?' active':'');});
-  }
-  window.journeyNav=function(d){journeyGoTo(idx+d);};
-  var timer=setInterval(function(){journeyGoTo(idx+1);},5000);
-  document.getElementById('jt').closest('.journey-gallery').addEventListener('mouseenter',function(){clearInterval(timer);});
-  document.getElementById('jt').closest('.journey-gallery').addEventListener('mouseleave',function(){timer=setInterval(function(){journeyGoTo(idx+1);},5000);});
-})();</script>
-
-<hr>
-
-<!-- THE VOICE CHILE 2023 -->
-<section id="voice">
-  <span class="label">National television · 2023</span>
-  <h2 style="margin-top:.25rem;font-size:1.65rem">The Voice Chile — Semi-Finalist</h2>
-  <div style="display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.1rem">
-    <span class="tag">Team Francisca Valenzuela</span>
-    <span class="tag gray">Chilevisión · prime-time</span>
-    <span class="tag gray">Top ~10 of ~120 contestants</span>
-  </div>
-  <p>Reached the semi-finals of <strong style="color:#f8fafc">The Voice Chile</strong>, captivating judges and audiences with a repertoire spanning rock, Latin balladry, and folk — from Aerosmith to Los Jaivas. Coached by singer-songwriter <strong style="color:#f8fafc">Francisca Valenzuela</strong>.</p>
-  <div class="video-2col">
-    <div>
-      <p style="font-size:.78rem;color:#64748b;margin:0 0 .5rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase">Blind audition — Getsemaní</p>
-      <div class="video-wrap">
-        <iframe src="https://www.youtube.com/embed/lA3OizSsjFg" title="Francisco Aleuy — Getsemaní — Blind Audition" allowfullscreen allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture"></iframe>
-      </div>
-    </div>
-    <div>
-      <p style="font-size:.78rem;color:#64748b;margin:0 0 .5rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase">Round of 16 — Dream On</p>
-      <div class="video-wrap">
-        <iframe src="https://www.youtube.com/embed/Lds8A4lGtVQ" title="Francisco Aleuy — Dream On — Octavos de Final" allowfullscreen allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture"></iframe>
-      </div>
-    </div>
-  </div>
-  <div class="card" style="margin-top:.5rem">
-    <p style="font-size:.76rem;font-weight:700;color:#64748b;letter-spacing:.12em;text-transform:uppercase;margin:0 0 .75rem">Repertoire · The Voice Chile 2023</p>
-    <div>
-      <span class="tag">Getsemaní — Jesus Christ Superstar</span>
-      <span class="tag">Como Quisiera Decirte — Los Ángeles Negros</span>
-      <span class="tag">Y Si Fuera Ella — Alejandro Sanz</span>
-      <span class="tag">Ahora Quién — Marc Anthony</span>
-      <span class="tag">Dream On — Aerosmith</span>
-      <span class="tag">Sube a Nacer Conmigo Hermano — Los Jaivas</span>
-      <span class="tag">La Nave del Olvido — José José</span>
+    <div style="flex:1 1 20rem;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;align-items:start">
+      <figure style="min-width:0;margin:0">
+        <img src="/assets/andromeda/cuentanos.jpg" alt="Francisco Aleuy as Jesus, standing with one arm extended toward the ensemble under stage lights" width="1439" height="959" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:8/7;object-fit:cover;border-radius:10px;border:1px solid rgba(167,139,250,.28);box-sizing:border-box;object-position:48% 47%">
+        <figcaption style="margin-top:.5rem;color:#cbd5e1;font-size:.8rem;line-height:1.45">Francisco as Jesus in <em>Jesus Christ Superstar</em> · Agrupación Andrómeda, 2026</figcaption>
+      </figure>
+      <figure style="min-width:0;margin:0">
+        <img src="/assets/The%20Voice.jpeg" alt="Francisco Aleuy beside the The Voice Chile logo" width="960" height="741" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;aspect-ratio:8/7;object-fit:cover;border-radius:10px;border:1px solid rgba(167,139,250,.28);box-sizing:border-box;object-position:43% 45%">
+        <figcaption style="margin-top:.5rem;color:#cbd5e1;font-size:.8rem;line-height:1.45">The Voice Chile · 2023 semifinalist<br><a href="https://www.youtube.com/watch?v=lA3OizSsjFg" style="color:var(--accent);text-underline-offset:.18em">Watch “Getsemaní”</a></figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
 <hr>
 
-<!-- STAGE CREDITS TIMELINE -->
+<section id="contact" style="text-align:center;padding:1rem 0 2rem">
+  <span class="label" style="text-align:center">Contact</span>
+  <h2 style="margin-top:.25rem;font-size:1.65rem">Let's Create Together</h2>
+  <p style="color:#94a3b8;max-width:480px;margin:.4rem auto 0;font-size:.9rem;line-height:1.7">Based in Vancouver. Available for artistic collaborations, musical projects, and performances in Vancouver and the Lower Mainland arts scene, across BC, and in Chile.</p>
+  <div class="btn-row">
+    <a href="mailto:faleuy@gmail.com?subject=Music%20booking%20inquiry" class="btn primary">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+      faleuy@gmail.com
+    </a>
+    <a href="https://www.instagram.com/franaleuy/" target="_blank" rel="noopener" class="btn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor" stroke="none"/></svg>
+      @franaleuy
+    </a>
+    <a href="https://www.tiktok.com/@fraleuy" target="_blank" rel="noopener" class="btn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.15 8.15 0 0 0 4.77 1.52V6.75a4.85 4.85 0 0 1-1-.06z"/></svg>
+      @fraleuy
+    </a>
+    <a href="/" class="btn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      IT Portfolio
+    </a>
+  </div>
+</section>
+
+<hr>
+
+<details class="archive" id="archive">
+  <summary>Full credits and archive</summary>
 <section id="credits">
   <span class="label">Stage credits</span>
   <h2 style="margin-top:.25rem;font-size:1.65rem">Musical Theatre</h2>
@@ -457,11 +402,69 @@ hr{border:none;height:1px;background:linear-gradient(90deg,transparent,rgba(167,
     </div>
   </div>
 </section>
+<section id="journey-gallery">
+  <span class="label">The story in images</span>
+  <h2 style="margin-top:.25rem;font-size:1.65rem">A Life on Stage</h2>
+  <p style="color:#94a3b8;font-size:.9rem;margin:.35rem 0 1rem;line-height:1.7">From a first piano lesson in Patagonia to the national stage — a visual journey through more than two decades of music, theatre, and performance.</p>
 
-
-<hr>
-
-<!-- COMMUNITY & ARTS LEADERSHIP -->
+  <div class="journey-gallery">
+    <div class="journey-track" id="jt">
+      <div class="journey-slide">
+        <img src="/assets/theatre-lesmis.png" alt="Les Misérables 2018 — Marius Pontmercy" loading="lazy">
+        <div class="journey-caption">
+          <div class="jc-era">2018 · Musical Theatre Debut</div>
+          <div class="jc-title">Les Misérables</div>
+          <div class="jc-role">Marius Pontmercy · Teatro Municipal de Cerro Navia, Santiago</div>
+        </div>
+      </div>
+      <div class="journey-slide">
+        <img src="/assets/theatre-wss.png" alt="Éxitos de Broadway 2019 — Riff" loading="lazy">
+        <div class="journey-caption">
+          <div class="jc-era">2019 · Teatro Municipal de Las Condes</div>
+          <div class="jc-title">Éxitos de Broadway</div>
+          <div class="jc-role">Riff (West Side Story) · Ensemble: Mamma Mia!, Wicked, The Greatest Showman</div>
+        </div>
+      </div>
+      <div class="journey-slide">
+        <img src="/assets/theatre-habito.png" alt="Cambio de Hábito 2019 — Happy Day" loading="lazy">
+        <div class="journey-caption">
+          <div class="jc-era">2019 · Musical Vecinal de Las Condes</div>
+          <div class="jc-title">Cambio de Hábito</div>
+          <div class="jc-role">Happy Day · Teatro Municipal de Las Condes, Santiago</div>
+        </div>
+      </div>
+      <div class="journey-slide">
+        <img src="/assets/theatre-hair.png" alt="Hair 2021 — Claude" loading="lazy">
+        <div class="journey-caption">
+          <div class="jc-era">2021 · Las Condes</div>
+          <div class="jc-title">Hair</div>
+          <div class="jc-role">Claude · Teatro Municipal de Las Condes, Santiago</div>
+        </div>
+      </div>
+    </div>
+    <button class="journey-btn prev" onclick="journeyNav(-1)" aria-label="Previous">&lsaquo;</button>
+    <button class="journey-btn next" onclick="journeyNav(1)" aria-label="Next">&rsaquo;</button>
+  </div>
+  <div class="journey-dots" id="jdots"></div>
+</section>
+<section id="competitions">
+  <span class="label">Competitions · 2024</span>
+  <h2 style="margin-top:.25rem;font-size:1.65rem">Recognition</h2>
+  <div class="comp-card">
+    <div class="medal"><svg width="44" height="44" viewBox="0 0 52 52" fill="none" aria-label="Silver medal"><path d="M13 9Q8.5 18 6 26Q6 34 11 42" stroke="rgba(100,116,139,.3)" stroke-width="1.2" fill="none" stroke-linecap="round"/><path d="M39 9Q43.5 18 46 26Q46 34 41 42" stroke="rgba(100,116,139,.3)" stroke-width="1.2" fill="none" stroke-linecap="round"/><ellipse cx="11" cy="8" rx="5.5" ry="2" fill="#64748b" transform="rotate(-45 11 8)"/><ellipse cx="7" cy="15" rx="5.5" ry="2" fill="#64748b" transform="rotate(-28 7 15)"/><ellipse cx="5" cy="23" rx="5.5" ry="2" fill="#64748b" transform="rotate(-8 5 23)"/><ellipse cx="6" cy="30" rx="5.5" ry="2" fill="#475569" transform="rotate(12 6 30)"/><ellipse cx="9" cy="37" rx="5.5" ry="2" fill="#475569" transform="rotate(30 9 37)"/><ellipse cx="14" cy="43" rx="5.5" ry="2" fill="#475569" transform="rotate(48 14 43)"/><ellipse cx="41" cy="8" rx="5.5" ry="2" fill="#64748b" transform="rotate(45 41 8)"/><ellipse cx="45" cy="15" rx="5.5" ry="2" fill="#64748b" transform="rotate(28 45 15)"/><ellipse cx="47" cy="23" rx="5.5" ry="2" fill="#64748b" transform="rotate(8 47 23)"/><ellipse cx="46" cy="30" rx="5.5" ry="2" fill="#475569" transform="rotate(-12 46 30)"/><ellipse cx="43" cy="37" rx="5.5" ry="2" fill="#475569" transform="rotate(-30 43 37)"/><ellipse cx="38" cy="43" rx="5.5" ry="2" fill="#475569" transform="rotate(-48 38 43)"/><path d="M18 44Q26 48.5 34 44" stroke="rgba(100,116,139,.55)" stroke-width="1.3" fill="none" stroke-linecap="round"/><circle cx="26" cy="26" r="14.5" fill="#334155" stroke="#94a3b8" stroke-width="2"/><circle cx="26" cy="26" r="11.5" fill="#1e293b"/><circle cx="26" cy="26" r="9.5" fill="none" stroke="rgba(148,163,184,.2)" stroke-width=".8"/><path d="M18.5 21A9.5 9.5 0 0 1 26 15" stroke="rgba(203,213,225,.2)" stroke-width="1.5" stroke-linecap="round" fill="none"/><rect x="21.5" y="20" width="3" height="11" rx="1" fill="#cbd5e1"/><rect x="27.5" y="20" width="3" height="11" rx="1" fill="#cbd5e1"/></svg></div>
+    <div>
+      <div style="font-weight:700;color:#f8fafc;margin-bottom:.2rem">Karaoke World Championships — Chilean Finals</div>
+      <div style="font-size:.84rem;color:#94a3b8;line-height:1.6">Runner-up in the Chilean national finals. The winner, Elizabeth Moya, went on to claim the international title in Finland, competing against representatives from 42 countries.</div>
+    </div>
+  </div>
+  <div class="comp-card">
+    <div class="medal"><svg width="44" height="44" viewBox="0 0 52 52" fill="none" aria-label="Silver medal"><path d="M13 9Q8.5 18 6 26Q6 34 11 42" stroke="rgba(100,116,139,.3)" stroke-width="1.2" fill="none" stroke-linecap="round"/><path d="M39 9Q43.5 18 46 26Q46 34 41 42" stroke="rgba(100,116,139,.3)" stroke-width="1.2" fill="none" stroke-linecap="round"/><ellipse cx="11" cy="8" rx="5.5" ry="2" fill="#64748b" transform="rotate(-45 11 8)"/><ellipse cx="7" cy="15" rx="5.5" ry="2" fill="#64748b" transform="rotate(-28 7 15)"/><ellipse cx="5" cy="23" rx="5.5" ry="2" fill="#64748b" transform="rotate(-8 5 23)"/><ellipse cx="6" cy="30" rx="5.5" ry="2" fill="#475569" transform="rotate(12 6 30)"/><ellipse cx="9" cy="37" rx="5.5" ry="2" fill="#475569" transform="rotate(30 9 37)"/><ellipse cx="14" cy="43" rx="5.5" ry="2" fill="#475569" transform="rotate(48 14 43)"/><ellipse cx="41" cy="8" rx="5.5" ry="2" fill="#64748b" transform="rotate(45 41 8)"/><ellipse cx="45" cy="15" rx="5.5" ry="2" fill="#64748b" transform="rotate(28 45 15)"/><ellipse cx="47" cy="23" rx="5.5" ry="2" fill="#64748b" transform="rotate(8 47 23)"/><ellipse cx="46" cy="30" rx="5.5" ry="2" fill="#475569" transform="rotate(-12 46 30)"/><ellipse cx="43" cy="37" rx="5.5" ry="2" fill="#475569" transform="rotate(-30 43 37)"/><ellipse cx="38" cy="43" rx="5.5" ry="2" fill="#475569" transform="rotate(-48 38 43)"/><path d="M18 44Q26 48.5 34 44" stroke="rgba(100,116,139,.55)" stroke-width="1.3" fill="none" stroke-linecap="round"/><circle cx="26" cy="26" r="14.5" fill="#334155" stroke="#94a3b8" stroke-width="2"/><circle cx="26" cy="26" r="11.5" fill="#1e293b"/><circle cx="26" cy="26" r="9.5" fill="none" stroke="rgba(148,163,184,.2)" stroke-width=".8"/><path d="M18.5 21A9.5 9.5 0 0 1 26 15" stroke="rgba(203,213,225,.2)" stroke-width="1.5" stroke-linecap="round" fill="none"/><rect x="21.5" y="20" width="3" height="11" rx="1" fill="#cbd5e1"/><rect x="27.5" y="20" width="3" height="11" rx="1" fill="#cbd5e1"/></svg></div>
+    <div>
+      <div style="font-weight:700;color:#f8fafc;margin-bottom:.2rem">Vocal Fest — Universidad Católica de Chile</div>
+      <div style="font-size:.84rem;color:#94a3b8;line-height:1.6">Second place in the Speech Therapy Singing Competition hosted by Pontificia Universidad Católica de Chile — a competition focused on the intersection of vocal technique and emotional expression.</div>
+    </div>
+  </div>
+</section>
 <section id="community">
   <span class="label">Community &amp; Arts Leadership</span>
   <h2 style="margin-top:.25rem;font-size:1.65rem">Giving Back</h2>
@@ -493,101 +496,6 @@ hr{border:none;height:1px;background:linear-gradient(90deg,transparent,rgba(167,
     </div>
   </div>
 </section>
-
-<hr>
-
-<!-- HOSPITALITY & EVENTS -->
-<section id="hospitality">
-  <span class="label">Hospitality &amp; Events</span>
-  <h2 style="margin-top:.25rem;font-size:1.65rem">Where Service Meets the Stage</h2>
-  <p style="color:#94a3b8;font-size:.9rem;margin:.35rem 0 1.25rem;line-height:1.75">Hands-on resort hospitality in BC — bartending, barista service, banquet support, and guest engagement — combined with 20+ years of live performance. Known for turning ordinary shifts into memorable guest experiences through music, warmth, and detail-driven service. Open to pub, restaurant, karaoke/entertainment, and hotel roles across the BC — available evenings, weekends, and holidays.</p>
-
-  <div class="comp-card" style="align-items:flex-start">
-    <div style="flex-shrink:0;width:72px;height:72px;border-radius:10px;background:rgba(167,139,250,.08);border:1px solid rgba(167,139,250,.25);display:flex;align-items:center;justify-content:center">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
-    </div>
-    <div>
-      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-bottom:.15rem">
-        <span style="font-weight:700;color:#f8fafc">Pool Attendant</span>
-        <span class="tag" style="margin:0;background:rgba(245,158,11,.1);border-color:rgba(245,158,11,.35);color:#f59e0b">Re-engaged 2026</span>
-      </div>
-      <div style="font-size:.8rem;color:#64748b;margin-bottom:.45rem">Watermark Beach Resort · BC · Apr–Sep 2026</div>
-      <div style="font-size:.84rem;color:#94a3b8;line-height:1.6">Re-engaged on a new seasonal contract after a year of consistent, high-quality service across resort hospitality roles. Maintains pool-area presentation and guest comfort to high resort standards during peak high-traffic periods.</div>
-    </div>
-  </div>
-
-  <div class="comp-card" style="align-items:flex-start">
-    <div style="flex-shrink:0;width:72px;height:72px;border-radius:10px;background:rgba(167,139,250,.08);border:1px solid rgba(167,139,250,.25);display:flex;align-items:center;justify-content:center">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
-    </div>
-    <div>
-      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-bottom:.15rem">
-        <span style="font-weight:700;color:#f8fafc">Bartender &amp; Barista</span>
-      </div>
-      <div style="font-size:.8rem;color:#64748b;margin-bottom:.45rem">Watermark Beach Resort · BC · Jun 2025–Feb 2026</div>
-      <div style="font-size:.84rem;color:#94a3b8;line-height:1.6">Full-time seasonal bar, café, and banquet/event service at a high-end beach resort. Built strong rapport with winter-season guests — coffee, conversation, curated music, games, and hockey broadcasts — and earned management's trust to operate independently during high-volume shifts.</div>
-    </div>
-  </div>
-
-  <div class="comp-card" style="align-items:flex-start">
-    <div style="flex-shrink:0;width:72px;height:72px;border-radius:10px;background:rgba(167,139,250,.08);border:1px solid rgba(167,139,250,.25);display:flex;align-items:center;justify-content:center">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
-    </div>
-    <div>
-      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-bottom:.15rem">
-        <span style="font-weight:700;color:#f8fafc">Karaoke Host / MC</span>
-      </div>
-      <div style="font-size:.8rem;color:#64748b;margin-bottom:.45rem">Cantobar Providencia · Santiago, Chile · Mar 2025 — later at Moosehead Pub, Newfoundland</div>
-      <div style="font-size:.84rem;color:#94a3b8;line-height:1.6">Hosted and energized karaoke sessions — curating music flow, managing the song queue, and building guests' confidence on stage. Hospitality and live entertainment in one role, on two continents.</div>
-    </div>
-  </div>
-
-  <div class="comp-card" style="align-items:flex-start">
-    <div style="flex-shrink:0;width:72px;height:72px;border-radius:10px;background:rgba(167,139,250,.08);border:1px solid rgba(167,139,250,.25);display:flex;align-items:center;justify-content:center">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-    </div>
-    <div>
-      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-bottom:.15rem">
-        <span style="font-weight:700;color:#f8fafc">Event Organizer</span>
-      </div>
-      <div style="font-size:.8rem;color:#64748b;margin-bottom:.45rem">Singer &amp; Actor Collectives · Chile · 2023 – 2024</div>
-      <div style="font-size:.84rem;color:#94a3b8;line-height:1.6">Organized live events with groups of singers and actors — coordinating logistics, lineups, and on-the-day production.</div>
-    </div>
-  </div>
-
-  <div style="margin-top:1.1rem">
-    <span class="tag">Serving It Right — Responsible Beverage Service (BC)</span>
-    <span class="tag">Professional Barista Certification — ACEBACH · 2025</span>
-    <span class="tag gray">Spanish — native</span>
-    <span class="tag gray">English — professional working proficiency</span>
-  </div>
-</section>
-
-<hr>
-
-<!-- COMPETITIONS -->
-<section id="competitions">
-  <span class="label">Competitions · 2024</span>
-  <h2 style="margin-top:.25rem;font-size:1.65rem">Recognition</h2>
-  <div class="comp-card">
-    <div class="medal"><svg width="44" height="44" viewBox="0 0 52 52" fill="none" aria-label="Silver medal"><path d="M13 9Q8.5 18 6 26Q6 34 11 42" stroke="rgba(100,116,139,.3)" stroke-width="1.2" fill="none" stroke-linecap="round"/><path d="M39 9Q43.5 18 46 26Q46 34 41 42" stroke="rgba(100,116,139,.3)" stroke-width="1.2" fill="none" stroke-linecap="round"/><ellipse cx="11" cy="8" rx="5.5" ry="2" fill="#64748b" transform="rotate(-45 11 8)"/><ellipse cx="7" cy="15" rx="5.5" ry="2" fill="#64748b" transform="rotate(-28 7 15)"/><ellipse cx="5" cy="23" rx="5.5" ry="2" fill="#64748b" transform="rotate(-8 5 23)"/><ellipse cx="6" cy="30" rx="5.5" ry="2" fill="#475569" transform="rotate(12 6 30)"/><ellipse cx="9" cy="37" rx="5.5" ry="2" fill="#475569" transform="rotate(30 9 37)"/><ellipse cx="14" cy="43" rx="5.5" ry="2" fill="#475569" transform="rotate(48 14 43)"/><ellipse cx="41" cy="8" rx="5.5" ry="2" fill="#64748b" transform="rotate(45 41 8)"/><ellipse cx="45" cy="15" rx="5.5" ry="2" fill="#64748b" transform="rotate(28 45 15)"/><ellipse cx="47" cy="23" rx="5.5" ry="2" fill="#64748b" transform="rotate(8 47 23)"/><ellipse cx="46" cy="30" rx="5.5" ry="2" fill="#475569" transform="rotate(-12 46 30)"/><ellipse cx="43" cy="37" rx="5.5" ry="2" fill="#475569" transform="rotate(-30 43 37)"/><ellipse cx="38" cy="43" rx="5.5" ry="2" fill="#475569" transform="rotate(-48 38 43)"/><path d="M18 44Q26 48.5 34 44" stroke="rgba(100,116,139,.55)" stroke-width="1.3" fill="none" stroke-linecap="round"/><circle cx="26" cy="26" r="14.5" fill="#334155" stroke="#94a3b8" stroke-width="2"/><circle cx="26" cy="26" r="11.5" fill="#1e293b"/><circle cx="26" cy="26" r="9.5" fill="none" stroke="rgba(148,163,184,.2)" stroke-width=".8"/><path d="M18.5 21A9.5 9.5 0 0 1 26 15" stroke="rgba(203,213,225,.2)" stroke-width="1.5" stroke-linecap="round" fill="none"/><rect x="21.5" y="20" width="3" height="11" rx="1" fill="#cbd5e1"/><rect x="27.5" y="20" width="3" height="11" rx="1" fill="#cbd5e1"/></svg></div>
-    <div>
-      <div style="font-weight:700;color:#f8fafc;margin-bottom:.2rem">Karaoke World Championships — Chilean Finals</div>
-      <div style="font-size:.84rem;color:#94a3b8;line-height:1.6">Runner-up in the Chilean national finals. The winner, Elizabeth Moya, went on to claim the international title in Finland, competing against representatives from 42 countries.</div>
-    </div>
-  </div>
-  <div class="comp-card">
-    <div class="medal"><svg width="44" height="44" viewBox="0 0 52 52" fill="none" aria-label="Silver medal"><path d="M13 9Q8.5 18 6 26Q6 34 11 42" stroke="rgba(100,116,139,.3)" stroke-width="1.2" fill="none" stroke-linecap="round"/><path d="M39 9Q43.5 18 46 26Q46 34 41 42" stroke="rgba(100,116,139,.3)" stroke-width="1.2" fill="none" stroke-linecap="round"/><ellipse cx="11" cy="8" rx="5.5" ry="2" fill="#64748b" transform="rotate(-45 11 8)"/><ellipse cx="7" cy="15" rx="5.5" ry="2" fill="#64748b" transform="rotate(-28 7 15)"/><ellipse cx="5" cy="23" rx="5.5" ry="2" fill="#64748b" transform="rotate(-8 5 23)"/><ellipse cx="6" cy="30" rx="5.5" ry="2" fill="#475569" transform="rotate(12 6 30)"/><ellipse cx="9" cy="37" rx="5.5" ry="2" fill="#475569" transform="rotate(30 9 37)"/><ellipse cx="14" cy="43" rx="5.5" ry="2" fill="#475569" transform="rotate(48 14 43)"/><ellipse cx="41" cy="8" rx="5.5" ry="2" fill="#64748b" transform="rotate(45 41 8)"/><ellipse cx="45" cy="15" rx="5.5" ry="2" fill="#64748b" transform="rotate(28 45 15)"/><ellipse cx="47" cy="23" rx="5.5" ry="2" fill="#64748b" transform="rotate(8 47 23)"/><ellipse cx="46" cy="30" rx="5.5" ry="2" fill="#475569" transform="rotate(-12 46 30)"/><ellipse cx="43" cy="37" rx="5.5" ry="2" fill="#475569" transform="rotate(-30 43 37)"/><ellipse cx="38" cy="43" rx="5.5" ry="2" fill="#475569" transform="rotate(-48 38 43)"/><path d="M18 44Q26 48.5 34 44" stroke="rgba(100,116,139,.55)" stroke-width="1.3" fill="none" stroke-linecap="round"/><circle cx="26" cy="26" r="14.5" fill="#334155" stroke="#94a3b8" stroke-width="2"/><circle cx="26" cy="26" r="11.5" fill="#1e293b"/><circle cx="26" cy="26" r="9.5" fill="none" stroke="rgba(148,163,184,.2)" stroke-width=".8"/><path d="M18.5 21A9.5 9.5 0 0 1 26 15" stroke="rgba(203,213,225,.2)" stroke-width="1.5" stroke-linecap="round" fill="none"/><rect x="21.5" y="20" width="3" height="11" rx="1" fill="#cbd5e1"/><rect x="27.5" y="20" width="3" height="11" rx="1" fill="#cbd5e1"/></svg></div>
-    <div>
-      <div style="font-weight:700;color:#f8fafc;margin-bottom:.2rem">Vocal Fest — Universidad Católica de Chile</div>
-      <div style="font-size:.84rem;color:#94a3b8;line-height:1.6">Second place in the Speech Therapy Singing Competition hosted by Pontificia Universidad Católica de Chile — a competition focused on the intersection of vocal technique and emotional expression.</div>
-    </div>
-  </div>
-</section>
-
-<hr>
-
-<!-- GATOVOX -->
 <section id="gatovox">
   <span class="label">Original project · 2024</span>
   <h2 style="margin-top:.25rem;font-size:1.65rem">GatoVox</h2>
@@ -600,41 +508,10 @@ hr{border:none;height:1px;background:linear-gradient(90deg,transparent,rgba(167,
   <div style="max-width:300px;margin:1.25rem auto">
     <p style="font-size:.78rem;color:#64748b;margin:0 0 .5rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;text-align:center">GatoVox · AI music short</p>
     <div class="video-wrap" style="padding-bottom:177.78%;border-radius:12px">
-      <iframe src="https://www.youtube.com/embed/N74rjKRiprQ" title="GatoVox" allowfullscreen allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture"></iframe>
+      <iframe loading="lazy" src="https://www.youtube.com/embed/N74rjKRiprQ" title="GatoVox" allowfullscreen allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture"></iframe>
     </div>
   </div>
 </section>
-
-<hr>
-
-<!-- WHERE ART MEETS CODE -->
-<section id="art-meets-code">
-  <span class="label">Technology &amp; The Arts</span>
-  <h2 style="margin-top:.25rem;font-size:1.65rem">Where Art Meets Code</h2>
-  <p style="color:#94a3b8;font-size:.9rem;margin:.35rem 0 1.1rem;line-height:1.75">Two careers that rarely share the same résumé. Francisco has spent decades interpreting characters on stage — and just as long building software, databases, and digital products. That dual perspective shapes how he thinks about both disciplines.</p>
-  <p style="color:#94a3b8;font-size:.9rem;margin:0 0 1.1rem;line-height:1.75">The performing arts world has real, underserved IT needs: audience management, digital production tools, community platforms for independent artists, migration-related cultural projects. Francisco sees those gaps not as obstacles, but as opportunities — and has the technical range to address them.</p>
-  <div style="background:rgba(123,77,200,.07);border:1px solid rgba(123,77,200,.25);border-radius:12px;padding:1.2rem 1.4rem;display:flex;gap:1rem;align-items:flex-start">
-    <div style="flex-shrink:0;margin-top:.1rem;display:flex;align-items:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></div>
-    <div>
-      <div style="font-weight:700;color:#f8fafc;margin-bottom:.3rem;font-size:.97rem">SoyManada — Trusted directory for the migrant community</div>
-      <p style="margin:0 0 .75rem;font-size:.86rem;color:#94a3b8;line-height:1.65">His most personal project: a digital platform that connects migrants with verified service providers — in their language, built with cultural empathy at its core. Technology that understands what it means to start over in a new country.</p>
-      <a href="https://soymanada.com" target="_blank" rel="noopener noreferrer" class="btn primary" style="font-size:.82rem;padding:.5rem 1.1rem">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-        soymanada.com
-      </a>
-    </div>
-  </div>
-  <div style="margin-top:1rem;text-align:center">
-    <a href="/" class="btn" style="font-size:.82rem">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-      View full IT Portfolio
-    </a>
-  </div>
-</section>
-
-<hr>
-
-<!-- THE ROAD HERE -->
 <section id="journey">
   <span class="label">The beginning</span>
   <h2 style="margin-top:.25rem;font-size:1.65rem">The Road Here</h2>
@@ -661,61 +538,46 @@ hr{border:none;height:1px;background:linear-gradient(90deg,transparent,rgba(167,
     </div>
   </div>
 </section>
+<section id="despecho-van" style="scroll-margin-top:7rem">
+  <span class="label">Backstage &middot; Vancouver</span>
+  <h2 style="margin-top:.25rem;font-size:1.65rem">Despecho Van</h2>
+  <p>A backstage moment filmed by Cristian Fuentes.</p>
+  <a class="btn" href="https://drive.google.com/file/d/1Z5-tkIAAQJBLapdJMtTgECBCmVcNjRta/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Open the original video in Google Drive ↗</a>
+</section>
+<script>(function(){
+  var total=4,idx=0;
+  var track=document.getElementById('jt');
+  var dotsEl=document.getElementById('jdots');
+  for(var i=0;i<total;i++){
+    var d=document.createElement('button');
+    d.className='journey-dot'+(i===0?' active':'');
+    d.setAttribute('aria-label','Slide '+(i+1));
+    d.setAttribute('data-i',i);
+    d.addEventListener('click',function(){journeyGoTo(parseInt(this.getAttribute('data-i')));});
+    dotsEl.appendChild(d);
+  }
+  function journeyGoTo(n){
+    idx=(n+total)%total;
+    track.style.transform='translateX(-'+(idx*100)+'%)';
+    var dots=dotsEl.querySelectorAll('.journey-dot');
+    dots.forEach(function(d,i){d.className='journey-dot'+(i===idx?' active':'');});
+  }
+  window.journeyNav=function(d){journeyGoTo(idx+d);};
+  var timer=setInterval(function(){journeyGoTo(idx+1);},5000);
+  document.getElementById('jt').closest('.journey-gallery').addEventListener('mouseenter',function(){clearInterval(timer);});
+  document.getElementById('jt').closest('.journey-gallery').addEventListener('mouseleave',function(){timer=setInterval(function(){journeyGoTo(idx+1);},5000);});
+})();</script>
+</details>
 
 <hr>
 
-<!-- ══════════════════════════════════════════
-     IT + ARTS BRIDGE
-════════════════════════════════════════════ -->
-<section id="bridge">
-  <span class="label">Cross-sector profile</span>
-  <h2 style="margin-top:.25rem;font-size:1.65rem">Where the Stage Meets the System</h2>
-  <p style="color:#94a3b8;font-size:.9rem;margin-bottom:1.25rem;line-height:1.7">Francisco's dual career isn't a coincidence — it's a rare advantage. He brings operational fluency <em>and</em> a performer's understanding of what it takes to put on a show. Arts organizations that need both creative energy and technical rigor will find a unique ally.</p>
-
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:1rem 0">
-    <div class="card" style="border-color:rgba(56,189,248,.2)">
-      <div style="margin-bottom:.6rem;display:flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div>
-      <div style="font-weight:700;color:#38bdf8;margin-bottom:.3rem;font-size:.88rem;text-transform:uppercase;letter-spacing:.08em">IT & Operations</div>
-      <p style="font-size:.8rem;color:#94a3b8;margin:0;line-height:1.65">Product Owner · Process Design · Systems Analysis · ERP · QA — built for scale, applied to complexity.</p>
-    </div>
-    <div class="card">
-      <div style="margin-bottom:.6rem;display:flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg></div>
-      <div style="font-weight:700;color:var(--accent);margin-bottom:.3rem;font-size:.88rem;text-transform:uppercase;letter-spacing:.08em">Performer's Lens</div>
-      <p style="font-size:.8rem;color:#94a3b8;margin:0;line-height:1.65">Led casts of 60+. Understands production timelines, artist coordination, and the operational reality of live performance.</p>
-    </div>
-  </div>
-
-  <div style="background:rgba(56,189,248,.05);border:1px solid rgba(56,189,248,.18);border-radius:10px;padding:1rem 1.2rem;margin-top:.75rem">
-    <p style="margin:0;font-size:.86rem;color:#94a3b8;line-height:1.65;text-align:center">Arts organizations, festivals, theatres, and creative companies looking for <strong style="color:#f8fafc">technically fluent operations leadership</strong> — <a href="/it/" style="color:#38bdf8;text-decoration:none;font-weight:600">see the full IT portfolio →</a></p>
-  </div>
+<section id="bridge" aria-labelledby="bridge-title">
+  <span id="art-meets-code"></span>
+  <h2 id="bridge-title">Music + technology</h2>
+  <p>I built a submission and review workflow for the Osoyoos & District Arts Council. It’s one example of how I use technology to help arts organizations do their work.</p>
+  <a class="btn" href="/lab/content-loop/">See the Arts Council project</a>
 </section>
-
-<hr>
-
-<!-- CONTACT -->
-<section id="contact" style="text-align:center;padding:1rem 0 2rem">
-  <span class="label" style="text-align:center">Contact</span>
-  <h2 style="margin-top:.25rem;font-size:1.65rem">Let's Create Together</h2>
-  <p style="color:#94a3b8;max-width:480px;margin:.4rem auto 0;font-size:.9rem;line-height:1.7">Based in Vancouver. Available for artistic collaborations, musical projects, and performances in Vancouver and the Lower Mainland arts scene, across BC, and in Chile.</p>
-  <div class="btn-row">
-    <a href="mailto:faleuy@gmail.com?subject=Music%20booking%20inquiry" class="btn primary">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
-      faleuy@gmail.com
-    </a>
-    <a href="https://www.instagram.com/franaleuy/" target="_blank" rel="noopener" class="btn">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor" stroke="none"/></svg>
-      @franaleuy
-    </a>
-    <a href="https://www.tiktok.com/@fraleuy" target="_blank" rel="noopener" class="btn">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.15 8.15 0 0 0 4.77 1.52V6.75a4.85 4.85 0 0 1-1-.06z"/></svg>
-      @fraleuy
-    </a>
-    <a href="/" class="btn">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-      IT Portfolio
-    </a>
-  </div>
-</section>
+<p id="hospitality" style="text-align:center;font-size:.82rem"><a href="/it/">Hospitality experience</a></p>
 
 </main>
 
@@ -753,4 +615,15 @@ hr{border:none;height:1px;background:linear-gradient(90deg,transparent,rgba(167,
 })();
 </script>
 
+<script>
+(function(){
+  function revealArchive(){
+    const target=document.getElementById(location.hash.slice(1));
+    const details=target && target.closest('details');
+    if(details && !details.open){details.open=true;requestAnimationFrame(()=>target.scrollIntoView());}
+  }
+  revealArchive();
+  window.addEventListener('hashchange',revealArchive);
+})();
+</script>
 </body></html>
