@@ -1,25 +1,34 @@
-const esp={both:"Ver las dos",copy:"Copiar correo",skip:"Saltar al contenido",brand:"Voz e interpretación",navtry:"Ver el libreto",navbook:"Pide una hora",eyebrow:"Clases de canto online · Vancouver, BC",one:"Una canción.",two:"Dos tomas.",lead:"Trae una canción que te guste. Trabajaremos la voz, el cuerpo y lo que quieres transmitir. Escucha qué va cambiando de una clase a otra.",herocta:"Pide tu llamada gratis",heroalt:"Mira cómo funciona ↓",subtitle:"15 minutos · Online · Español o inglés",coach:"Coach vocal · Semifinalista de The Voice Chile",demo:"01 / Libreto de ensayo · Ejemplo escrito, sin audio",moment:"La misma frase. Otra intención.",legend:"Cambia de toma",take1:"01 · Primera pasada",take2:"02 · Después de la clase",phrase:"«Te dejé la luz encendida.»",fhead:"Primera pasada",fbody:"Las primeras palabras salieron muy rápido. Apenas quedó espacio para sentir a quién iba dirigida la frase.",shead:"Segunda toma",sbody:"Una pausa antes de «dejé» hizo que sonara como una invitación. Cambió la intención, no las palabras.",try:"Pruébalo:",exercise:"Dile la frase a alguien que extrañas. Luego cántala sin perder de vista a esa persona.",progress:"Fíjate en qué cambió.",p1:"Trae una canción",p1b:"Elige un fragmento y qué quieres que sienta quien te escucha.",p2:"Vuelve a cantarlo en cada clase",p2b:"Comparamos un momento concreto y te llevas algo que practicar.",p3:"Lleva un registro",p3b:"Si prefieres no grabarte, usamos notas de clase. La comparación opcional con IA está en desarrollo y no forma parte de las clases actuales.",bookey:"02 / Empieza aquí",bookhead:"Cuéntame qué quieres cantar.",bookbody:"Parte con una conversación online gratis de 15 minutos. Hablamos de tu canción, tu meta y si el pack de dos clases te hace sentido.",offer:"Pack piloto · Dos clases online de 60 minutos y devolución personal. No hay cobro en este sitio.",request:"Pide una hora",requestbody:"Elige un día y una hora de Vancouver. Se abrirá tu correo para enviar una solicitud. La hora queda reservada solo cuando yo te confirme.",date:"Día que prefieres",time:"Hora que prefieres (Vancouver)",send:"Abrir mi correo",email:"Escríbele a Francisco",noaudio:"No necesitas mandar una grabación para pedir una hora.",footer:"Francisco Aleuy · Portafolio artístico"};
-Object.assign(esp, {"desk":"Tu primer paso","start":"Empieza a tu ritmo.","flex":"No necesitas llamada, grabación ni cuenta. Elige cómo prefieres empezar.","cliptitle":"Canta 30 segundos","clipbody":"Usa el micrófono del teléfono o del computador, o aprovecha una grabación corta que ya tengas. Con una frase basta.","clipprivacy":"Esta página no sube tu grabación. Si decides enviarla por correo, Francisco la usará para entender tus objetivos de canto. Francisco no la publicará ni la pondrá en herramientas de IA. Los proveedores de correo procesan lo que envíes. Solo para mayores de 18 años. Puedes pedirle a Francisco que la borre.","recstart":"Grabar audio","recstop":"Parar grabación","recshare":"Compartir la toma","recsave":"Guardar audio","recdelete":"Borrar esta toma","existing":"Abrir correo y adjuntar tu toma","texttitle":"Cuéntame qué quieres trabajar","textbody":"Con un par de líneas basta: qué quieres cantar, qué te cuesta o para qué fecha te estás preparando. No necesitas grabarte.","textsend":"Escríbele a Francisco","calltitle":"¿Prefieres conversar primero?","requestbody":"Pide una llamada online gratis de 15 minutos. Elige una hora de Vancouver y envíala por correo. Francisco te responderá para confirmar si puede.","email":"Pedir llamada por correo","herocta":"Empieza a tu ritmo","navbook":"Empieza aquí","subtitle":"Sin llamada obligatoria · Español o inglés","bookhead":"Tu primera toma, a tu manera.","bookbody":"Puedes grabarte, escribirme o conversar conmigo. Lo importante es saber qué quieres trabajar, no el formato que elijas.","credits":"Francisco Aleuy en Jesucristo Superstar · Agrupación Andrómeda","voice":"Ver «Dream On» · The Voice Chile ↗"});
-const parts=[...document.querySelectorAll("[data-i]")],en=Object.fromEntries(parts.map(el=>[el.dataset.i,el.textContent]));
-const form=document.querySelector("#request-form"), date=document.querySelector("#date"), time=document.querySelector("#time"), lang=document.querySelector("#lang");
-const fallback=document.querySelector("#fallback");
-const copyStatus=document.querySelector("#copy-status");
-const emailAddress="contact@franciscoaleuy.ca";
-const shareLinks=[...document.querySelectorAll("[data-mail]")];
-const subjects={take:["My first take","Mi primera toma"],goal:["My singing goal","Mi objetivo de canto"],call:["15-minute intro","Llamada inicial de 15 minutos"]};
-const bodies={take:["Hi Francisco, here is my first take. My song and the part I want to work on: ","Hola Francisco, te adjunto mi primera toma. Mi canción y la parte que quiero trabajar: "],goal:["Hi Francisco, here is what I want to sing or work on: ","Hola Francisco, esto es lo que quiero cantar o trabajar: "],call:["Hi Francisco, I would like to request a 15-minute intro. My preferred Vancouver time is: ","Hola Francisco, quiero pedir una llamada de 15 minutos. Mi horario de Vancouver preferido es: "]};
-function mail(to,subject,body){return "mailto:"+to+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);}
-const status=document.querySelector("#status"),copy=document.querySelector("#copy");
-if(navigator.clipboard){copy.hidden=false;copy.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("contact@franciscoaleuy.ca");copyStatus.textContent=spanish?"Correo copiado.":"Email copied.";}catch{copyStatus.textContent=spanish?"Selecciona y copia el correo de arriba.":"Select and copy the email address above.";}});}
-Object.assign(en, {"lessonTitle":"Choose how much support you want.","lessonLead":"Start with one class or get feedback between lessons. No call or recording is required.","phrasePlan":"One Phrase","phraseTime":"/ 30 min","phraseDetail":"Work on one part of a song and leave with one thing to practise. No review between classes.","songPlan":"One Song","songTime":"/ 60 min","songDetail":"Work on voice, body and interpretation through a song you choose. Take home a practice guide. No review between classes.","takesPlan":"Two Takes","takesTime":"/ two 60-min classes","takesDetail":"Get one personal review from Francisco between classes, then revisit the same phrase together. Share a short recording or use written notes.","lessonCTA":"Tell me which option works for you","lessonPayment":"Request a lesson by email. No automatic booking or payment on this site.","lessonNav":"Lessons and prices"});
-Object.assign(esp, {"lessonTitle":"Elige cuánto acompañamiento quieres.","lessonLead":"Empieza con una clase suelta o pide devolución entre clases. No tienes que agendar una llamada ni grabarte.","phrasePlan":"Una frase","phraseTime":"/ 30 min","phraseDetail":"Trabaja una parte de una canción y llévate una indicación concreta para practicar. Sin revisión entre clases.","songPlan":"Una canción","songTime":"/ 60 min","songDetail":"Trabaja voz, cuerpo e interpretación con una canción que tú elijas. Te llevas una guía de práctica. Sin revisión entre clases.","takesPlan":"Dos tomas","takesTime":"/ dos clases de 60 min","takesDetail":"Recibe una devolución personal de Francisco entre clases y vuelvan a trabajar la misma frase. Puedes compartir una toma corta o usar notas escritas.","lessonCTA":"Cuéntame qué opción te acomoda","lessonPayment":"Solicita tu clase por correo. Este sitio no reserva ni cobra automáticamente.","lessonNav":"Ver clases y precios"});
-Object.assign(en, {"photoCue":"Live on stage","demo":"01 / Rehearsal room · Written exercise, no audio","lead":"Bring a song you love. Work on your voice, your body and what you want the song to say. Notice what changes from lesson to lesson.","p3b":"Use lesson notes to remember what changed if you prefer not to record."});
-Object.assign(esp, {"photoCue":"En escena","demo":"01 / Sala de ensayo · Ejercicio escrito, sin audio","lead":"Trae una canción que te guste. Trabajaremos la voz, el cuerpo y lo que quieres transmitir. Fíjate en lo que cambia de una clase a otra.","p3b":"Si prefieres no grabarte, usa las notas de clase para recordar qué cambió."});
-let spanish=new URLSearchParams(location.search).get("lang")==="es";
-function render(){document.documentElement.lang=spanish?"es":"en";parts.forEach(el=>el.textContent=(spanish?esp:en)[el.dataset.i]);lang.textContent=spanish?"EN":"ES";lang.lang=spanish?"en":"es";lang.setAttribute("aria-label",spanish?"Switch to English":"Cambiar a español");shareLinks.forEach(a=>{const key=a.dataset.mail,i=spanish?1:0;a.href=mail(emailAddress,"Segunda Toma | "+subjects[key][i],bodies[key][i]);});document.title=spanish?"Segunda Toma | Clases de canto con Francisco Aleuy":"Segunda Toma | Singing Lessons with Francisco Aleuy";window.dispatchEvent(new Event("studio-language"));}
-lang.addEventListener("click",()=>{spanish=!spanish;render()});
-render();
-const fmt=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Vancouver",year:"numeric",month:"2-digit",day:"2-digit"});
-const d=Object.fromEntries(fmt.formatToParts().map(p=>[p.type,p.value]));date.min=[d.year,d.month,d.day].join("-");
-form.hidden=false;
-form.addEventListener("submit",event=>{event.preventDefault();const text=spanish?"Hola Francisco, quiero pedir una llamada de 15 minutos. Mi horario preferido es: ":"Hi Francisco, I'd like a 15-minute intro. My preferred time is: "; const zone=spanish?" (hora Vancouver).":" (Vancouver time).";status.textContent=spanish?"Aún no se ha enviado. Presiona Enviar en tu correo.":"Not sent yet. Press Send in your email app.";location.href="mailto:contact@franciscoaleuy.ca?subject="+encodeURIComponent(spanish?"Segunda Toma: solicitud de llamada":"Segunda Toma: intro request")+"&body="+encodeURIComponent(text+date.value+" "+time.value+zone+"\n\n");});
+(() => {
+  const es = document.documentElement.lang === "es";
+  const email = "contact@franciscoaleuy.ca";
+  const copy = document.getElementById("copy");
+  const copyStatus = document.getElementById("copy-status");
+  if (navigator.clipboard) {
+    copy.hidden = false;
+    copy.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(email);
+        copyStatus.textContent = es ? "Correo copiado." : "Email copied.";
+      } catch {
+        copyStatus.textContent = es ? "Selecciona y copia el correo de arriba." : "Select and copy the email address above.";
+      }
+    });
+  }
+  const form = document.getElementById("request-form");
+  const date = document.getElementById("date");
+  const time = document.getElementById("time");
+  const status = document.getElementById("status");
+  const fmt = new Intl.DateTimeFormat("en-CA", {timeZone:"America/Vancouver", year:"numeric", month:"2-digit", day:"2-digit"});
+  const d = Object.fromEntries(fmt.formatToParts().map(p => [p.type, p.value]));
+  date.min = [d.year, d.month, d.day].join("-");
+  form.hidden = false;
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    const text = es ? "Hola Francisco, quiero pedir una llamada de 15 minutos. Mi horario preferido es: " : "Hi Francisco, I'd like a 15-minute intro. My preferred time is: ";
+    const zone = es ? " (hora Vancouver)." : " (Vancouver time).";
+    status.textContent = es ? "Aún no se ha enviado. Presiona Enviar en tu correo." : "Not sent yet. Press Send in your email app.";
+    const subject = encodeURIComponent(es ? "Segunda Toma: solicitud de llamada" : "Segunda Toma: intro request");
+    const body = encodeURIComponent(text + date.value + " " + time.value + zone + "\n\n");
+    location.href = "mailto:" + email + "?subject=" + subject + "&body=" + body;
+  });
+})();

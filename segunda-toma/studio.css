@@ -42,3 +42,5 @@ blockquote{font:750 clamp(1.65rem,4.5vw,3.7rem)/1.14 system-ui,sans-serif;letter
 @media(max-width:960px){.hero h1{font-size:clamp(2.85rem,7.4vw,5rem)}}
 @media(max-width:740px){.hero{grid-template-columns:1fr;gap:1.7rem;padding-block:2rem 2.4rem}.hero h1{font-size:clamp(2.5rem,10.2vw,4.7rem);margin-bottom:1rem}.mast{align-items:flex-start}.mast nav a{font-size:.75rem}.identity{white-space:normal;min-width:0}.portrait .mat img{aspect-ratio:1.48}.portrait .photo-cue{font-size:.58rem}.lead{margin-top:.9rem}#lessons li{padding-top:.8rem}.book-grid{gap:1.3rem}}
 @media(max-width:380px){nav{gap:.46rem}.identity,.identity:hover{font-size:1.15rem}}
+
+.mast #lang{display:inline-grid;place-items:center;min-width:44px;min-height:44px;border:1px solid var(--line);text-decoration:none}
