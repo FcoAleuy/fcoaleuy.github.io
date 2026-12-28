@@ -1,0 +1,7 @@
+
+.portrait-frame>.portrait,.hero-frame>.hero-img{object-fit:contain!important;object-position:50% 80%!important;filter:none!important;border-radius:inherit!important;background:radial-gradient(ellipse at bottom,#345264,#172637 65%);animation:editorial-enter .8s ease-out both}
+.portrait-frame::before,.portrait-frame::after,.hero-frame::before,.hero-frame::after{animation-duration:18s!important}
+img.editorial-vignette{object-fit:contain!important;background:radial-gradient(ellipse at 50% 55%,#3b3042,#141d2a 78%);border-radius:10px}
+img.editorial-card{object-fit:cover!important}
+@keyframes editorial-enter{from{opacity:.3;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.portrait-frame>.portrait,.hero-frame>.hero-img{animation:none!important;transform:none!important;opacity:1!important}.portrait-frame::before,.portrait-frame::after,.hero-frame::before,.hero-frame::after{animation:none!important}}
